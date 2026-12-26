@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "VoxelSet",
+  "id": "honey-tower",
+  "theme": "forest",
+  "mcVersion": "1.21.10",
+  "palette": {
+    "d": "dirt",
+    "g": "grass_block",
+    "h": "honey_block",
+    "l": "oak_log",
+    "lv": "oak_leaves"
+  },
+  "ops": [
+    {
+      "op": "fill",
+      "from": [
+        -32,
+        -3,
+        -32
+      ],
+      "to": [
+        32,
+        -2,
+        32
+      ],
+      "block": "d"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -32,
+        -1,
+        -32
+      ],
+      "to": [
+        32,
+        -1,
+        32
+      ],
+      "block": "g"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -2,
+        0,
+        1
+      ],
+      "to": [
+        2,
+        14,
+        3
+      ],
+      "block": "h"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -14,
+        0,
+        5
+      ],
+      "to": [
+        -14,
+        8,
+        5
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -18,
+        6,
+        2
+      ],
+      "to": [
+        -10,
+        10,
+        8
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        14,
+        0,
+        6
+      ],
+      "to": [
+        14,
+        9,
+        6
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        10,
+        7,
+        3
+      ],
+      "to": [
+        18,
+        11,
+        9
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        3,
+        13,
+        2
+      ],
+      "to": [
+        3,
+        13,
+        2
+      ],
+      "block": "h"
+    }
+  ],
+  "sky": {
+    "preset": "day",
+    "fogNear": 18,
+    "fogFar": 70
+  },
+  "mobs": [],
+  "props": [],
+  "characters": [],
+  "cameras": [
+    {
+      "id": "honey-slide",
+      "position": [
+        7,
+        8,
+        -15
+      ],
+      "lookAt": [
+        0,
+        6,
+        0
+      ],
+      "fov": 50
+    }
+  ]
+}

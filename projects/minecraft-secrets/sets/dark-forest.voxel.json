@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "VoxelSet",
+  "id": "dark-forest",
+  "theme": "forest",
+  "mcVersion": "any",
+  "palette": {
+    "d": "dirt",
+    "g": "grass_block",
+    "l": "oak_log",
+    "lv": "oak_leaves"
+  },
+  "ops": [
+    {
+      "op": "fill",
+      "from": [
+        -40,
+        -3,
+        -40
+      ],
+      "to": [
+        40,
+        -2,
+        40
+      ],
+      "block": "d"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -40,
+        -1,
+        -40
+      ],
+      "to": [
+        40,
+        -1,
+        40
+      ],
+      "block": "g"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -12,
+        0,
+        3
+      ],
+      "to": [
+        -12,
+        10,
+        3
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -16,
+        7,
+        0
+      ],
+      "to": [
+        -8,
+        11,
+        8
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        12,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        11,
+        4
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        8,
+        7,
+        0
+      ],
+      "to": [
+        16,
+        12,
+        8
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -10,
+        0,
+        16
+      ],
+      "to": [
+        -10,
+        9,
+        16
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -14,
+        6,
+        12
+      ],
+      "to": [
+        -6,
+        10,
+        20
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        10,
+        0,
+        17
+      ],
+      "to": [
+        10,
+        10,
+        17
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        6,
+        7,
+        13
+      ],
+      "to": [
+        14,
+        11,
+        21
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -20,
+        0,
+        12
+      ],
+      "to": [
+        -20,
+        9,
+        12
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -24,
+        6,
+        8
+      ],
+      "to": [
+        -16,
+        10,
+        16
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        20,
+        0,
+        13
+      ],
+      "to": [
+        20,
+        9,
+        13
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        16,
+        6,
+        9
+      ],
+      "to": [
+        24,
+        10,
+        17
+      ],
+      "block": "lv"
+    }
+  ],
+  "sky": {
+    "preset": "night",
+    "fogNear": 5,
+    "fogFar": 30
+  },
+  "mobs": [],
+  "props": [],
+  "characters": [],
+  "cameras": [
+    {
+      "id": "enderman-reveal",
+      "position": [
+        0,
+        3.5,
+        -13
+      ],
+      "lookAt": [
+        1.2,
+        1.7,
+        -1
+      ],
+      "fov": 42
+    }
+  ]
+}

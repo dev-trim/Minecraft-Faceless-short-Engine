@@ -1,0 +1,376 @@
+{
+ "atmo": {},
+ "shots": {
+  "01": {
+   "cam": [
+    {
+     "f": 0,
+     "pos": [
+      0,
+      4,
+      -15
+     ],
+     "look": [
+      0,
+      1.5,
+      -6
+     ],
+     "fov": 45,
+     "ease": "inOut"
+    },
+    {
+     "f": 179,
+     "pos": [
+      0.0,
+      3.9,
+      -14.64
+     ],
+     "look": [
+      0,
+      1.5,
+      -6
+     ],
+     "fov": 45,
+     "ease": "linear"
+    },
+    {
+     "f": 192,
+     "pos": [
+      0.0,
+      3.9,
+      -14.64
+     ],
+     "look": [
+      0,
+      1.5,
+      -6
+     ],
+     "fov": 45,
+     "ease": "linear"
+    }
+   ],
+   "autokey": "fit ok",
+   "dof": 0,
+   "motion": "vanilla",
+   "gaitSync": true
+  },
+  "02": {
+   "cam": [
+    {
+     "f": 0,
+     "pos": [
+      0,
+      4,
+      -14
+     ],
+     "look": [
+      0,
+      1.5,
+      -5
+     ],
+     "fov": 48,
+     "ease": "inOut"
+    },
+    {
+     "f": 269,
+     "pos": [
+      0.0,
+      3.9,
+      -13.64
+     ],
+     "look": [
+      0,
+      1.5,
+      -5
+     ],
+     "fov": 48,
+     "ease": "linear"
+    },
+    {
+     "f": 282,
+     "pos": [
+      0.0,
+      3.9,
+      -13.64
+     ],
+     "look": [
+      0,
+      1.5,
+      -5
+     ],
+     "fov": 48,
+     "ease": "linear"
+    }
+   ],
+   "autokey": "fit ok",
+   "dof": 0,
+   "motion": "vanilla",
+   "gaitSync": true
+  },
+  "03": {
+   "cam": [
+    {
+     "f": 0,
+     "pos": [
+      0,
+      3.5,
+      -13
+     ],
+     "look": [
+      1.2,
+      1.7,
+      -1
+     ],
+     "fov": 42,
+     "ease": "inOut"
+    },
+    {
+     "f": 269,
+     "pos": [
+      0.048,
+      3.428,
+      -12.52
+     ],
+     "look": [
+      1.2,
+      1.7,
+      -1
+     ],
+     "fov": 42,
+     "ease": "linear"
+    },
+    {
+     "f": 282,
+     "pos": [
+      0.048,
+      3.428,
+      -12.52
+     ],
+     "look": [
+      1.2,
+      1.7,
+      -1
+     ],
+     "fov": 42,
+     "ease": "linear"
+    }
+   ],
+   "autokey": "fit ok",
+   "dof": 0,
+   "motion": "vanilla",
+   "gaitSync": true
+  },
+  "04": {
+   "cam": [
+    {
+     "f": 0,
+     "pos": [
+      0,
+      5,
+      -22
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "inOut"
+    },
+    {
+     "f": 209,
+     "pos": [
+      0.0,
+      4.88,
+      -21.28
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "linear"
+    },
+    {
+     "f": 222,
+     "pos": [
+      0.0,
+      4.88,
+      -21.28
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "linear"
+    }
+   ],
+   "autokey": "fit ok",
+   "dof": 0,
+   "motion": "vanilla",
+   "gaitSync": true
+  },
+  "05": {
+   "cam": [
+    {
+     "f": 0,
+     "pos": [
+      0,
+      5,
+      -22
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "inOut"
+    },
+    {
+     "f": 269,
+     "pos": [
+      0.0,
+      4.88,
+      -21.28
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "linear"
+    },
+    {
+     "f": 282,
+     "pos": [
+      0.0,
+      4.88,
+      -21.28
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "linear"
+    }
+   ],
+   "autokey": "fit ok",
+   "dof": 0,
+   "motion": "vanilla",
+   "gaitSync": true
+  },
+  "06": {
+   "cam": [
+    {
+     "f": 0,
+     "pos": [
+      0,
+      5,
+      -22
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "inOut"
+    },
+    {
+     "f": 299,
+     "pos": [
+      0.0,
+      4.88,
+      -21.28
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "linear"
+    },
+    {
+     "f": 312,
+     "pos": [
+      0.0,
+      4.88,
+      -21.28
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "linear"
+    }
+   ],
+   "autokey": "fit ok",
+   "dof": 0,
+   "motion": "vanilla",
+   "gaitSync": true
+  },
+  "07": {
+   "cam": [
+    {
+     "f": 0,
+     "pos": [
+      0,
+      5,
+      -22
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "inOut"
+    },
+    {
+     "f": 120,
+     "pos": [
+      0.0,
+      4.88,
+      -21.28
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "linear"
+    },
+    {
+     "f": 133,
+     "pos": [
+      0.0,
+      4.88,
+      -21.28
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 50,
+     "ease": "linear"
+    }
+   ],
+   "autokey": "fit ok",
+   "dof": 0,
+   "motion": "vanilla",
+   "gaitSync": true
+  }
+ }
+}

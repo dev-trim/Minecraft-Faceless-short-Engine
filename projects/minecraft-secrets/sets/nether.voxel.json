@@ -1,0 +1,187 @@
+{
+    "schemaVersion":  "1.0.0",
+    "kind":  "VoxelSet",
+    "id":  "nether",
+    "theme":  "nether",
+    "mcVersion":  "1.21.10",
+    "palette":  {
+                    "n":  "netherrack",
+                    "l":  "lava",
+                    "b":  "basalt",
+                    "r":  "red_wool",
+                    "w":  "white_wool",
+                    "o":  "oak_planks"
+                },
+    "ops":  [
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 -32,
+                                 -3,
+                                 -32
+                             ],
+                    "to":  [
+                               32,
+                               -2,
+                               32
+                           ],
+                    "block":  "n"
+                },
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 -32,
+                                 -1,
+                                 -32
+                             ],
+                    "to":  [
+                               32,
+                               -1,
+                               32
+                           ],
+                    "block":  "n"
+                },
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 -8,
+                                 -1,
+                                 2
+                             ],
+                    "to":  [
+                               -3,
+                               -1,
+                               16
+                           ],
+                    "block":  "l"
+                },
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 12,
+                                 -1,
+                                 4
+                             ],
+                    "to":  [
+                               18,
+                               -1,
+                               16
+                           ],
+                    "block":  "l"
+                },
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 -16,
+                                 0,
+                                 8
+                             ],
+                    "to":  [
+                               -16,
+                               10,
+                               8
+                           ],
+                    "block":  "b"
+                },
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 16,
+                                 0,
+                                 18
+                             ],
+                    "to":  [
+                               16,
+                               12,
+                               18
+                           ],
+                    "block":  "b"
+                },
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 -19,
+                                 8,
+                                 5
+                             ],
+                    "to":  [
+                               -13,
+                               11,
+                               11
+                           ],
+                    "block":  "b"
+                },
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 13,
+                                 9,
+                                 15
+                             ],
+                    "to":  [
+                               19,
+                               13,
+                               21
+                           ],
+                    "block":  "b"
+                },
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 0,
+                                 0,
+                                 2
+                             ],
+                    "to":  [
+                               1,
+                               0,
+                               2
+                           ],
+                    "block":  "w"
+                },
+                {
+                    "op":  "fill",
+                    "from":  [
+                                 0,
+                                 0,
+                                 3
+                             ],
+                    "to":  [
+                               1,
+                               0,
+                               3
+                           ],
+                    "block":  "r"
+                }
+            ],
+    "sky":  {
+                "preset":  "nether",
+                "fogNear":  5,
+                "fogFar":  35
+            },
+    "mobs":  [
+
+             ],
+    "props":  [
+
+              ],
+    "characters":  [
+
+                   ],
+    "cameras":  [
+                    {
+                        "id":  "nether-bed-wide",
+                        "position":  [
+                                         0,
+                                         5,
+                                         -18
+                                     ],
+                        "lookAt":  [
+                                       0,
+                                       1,
+                                       1
+                                   ],
+                        "fov":  48
+                    }
+                ]
+}

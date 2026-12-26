@@ -1,0 +1,25 @@
+{
+ "slug": "minecraft-secrets",
+ "stage": "public/mc-preview/minecraft-secrets",
+ "voice": "audio/vo.wav",
+ "comp": "MinecraftSecrets",
+ "comp60": "MinecraftSecrets-60",
+ "sections": {
+  "1": [
+   "01",
+   "02"
+  ],
+  "2": [
+   "03",
+   "04"
+  ],
+  "3": [
+   "05",
+   "07"
+  ]
+ },
+ "direction": {},
+ "skins": {},
+ "motion": "vanilla",
+ "gaitSync": true
+}

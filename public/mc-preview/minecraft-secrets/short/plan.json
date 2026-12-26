@@ -1,0 +1,190 @@
+{
+ "schemaVersion": "1.0.0",
+ "kind": "AnimationPlan",
+ "script": {
+  "file": "projects/minecraft-secrets/SCRIPT.md",
+  "sha256": ""
+ },
+ "fps": 30,
+ "generatedBy": {
+  "backend": "skill",
+  "model": "mcshort"
+ },
+ "shots": [
+  {
+   "shotId": "01",
+   "take": null,
+   "startSec": 0.0,
+   "endSec": 6.0,
+   "startFrame": 0,
+   "endFrame": 180,
+   "environmentId": "a01",
+   "charactersPresent": [],
+   "narrationText": "Minecraft khelte ho? Toh ruk jao! Kyunki aaj main tumhe batane wala hoon Minecraft ke 5 aise",
+   "cameraDirectives": [
+    {
+     "id": "01-cam",
+     "startFrame": 0,
+     "endFrame": 180,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "02",
+   "take": null,
+   "startSec": 6.0,
+   "endSec": 15.0,
+   "startFrame": 180,
+   "endFrame": 450,
+   "environmentId": "a02",
+   "charactersPresent": [],
+   "narrationText": "secrets, jo shayad tumhe nahi pata honge! Kya tumhe pata hai? Agar Skeleton ke arrow se Creeper mar jaaye, toh woh ek Music Disc drop kar sakta hai! Aur haan,",
+   "cameraDirectives": [
+    {
+     "id": "02-cam",
+     "startFrame": 180,
+     "endFrame": 450,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "03",
+   "take": null,
+   "startSec": 15.0,
+   "endSec": 24.0,
+   "startFrame": 450,
+   "endFrame": 720,
+   "environmentId": "a03",
+   "charactersPresent": [],
+   "narrationText": "ye trick actually kaam karti hai! Enderman ko bina dar ke dekhna hai? Bas ek Carved Pumpkin pehen lo! Ab tum uski aankhon mein directly dekh sakte ho, bina usse",
+   "cameraDirectives": [
+    {
+     "id": "03-cam",
+     "startFrame": 450,
+     "endFrame": 720,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "04",
+   "take": null,
+   "startSec": 24.0,
+   "endSec": 31.0,
+   "startFrame": 720,
+   "endFrame": 930,
+   "environmentId": "a04",
+   "charactersPresent": [],
+   "narrationText": "aggressive kiye! Creepers cats se darte hain! Ek chhoti si billi bhi dangerous Creeper ko tumse door bhaga",
+   "cameraDirectives": [
+    {
+     "id": "04-cam",
+     "startFrame": 720,
+     "endFrame": 930,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "05",
+   "take": null,
+   "startSec": 31.0,
+   "endSec": 40.0,
+   "startFrame": 930,
+   "endFrame": 1200,
+   "environmentId": "a05",
+   "charactersPresent": [],
+   "narrationText": "sakti hai! Honey Blocks sirf decoration ke liye nahi hain! In par slide karne se tumhari falling speed slow ho sakti hai. Matlab,",
+   "cameraDirectives": [
+    {
+     "id": "05-cam",
+     "startFrame": 930,
+     "endFrame": 1200,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "06",
+   "take": null,
+   "startSec": 40.0,
+   "endSec": 50.0,
+   "startFrame": 1200,
+   "endFrame": 1500,
+   "environmentId": "a06",
+   "charactersPresent": [],
+   "narrationText": "ye blocks tumhari jaan bhi bacha sakte hain! Nether mein bed lagakar sone ki galti kabhi mat karna! Kyunki wahan bed par sone ki koshish karoge, toh BOOM! Ek massive explosion hoga! Ab batao,",
+   "cameraDirectives": [
+    {
+     "id": "06-cam",
+     "startFrame": 1200,
+     "endFrame": 1500,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "07",
+   "take": null,
+   "startSec": 50.0,
+   "endSec": 54.03333333333333,
+   "startFrame": 1500,
+   "endFrame": 1621,
+   "environmentId": "a07",
+   "charactersPresent": [],
+   "narrationText": "in 5 secrets mein se kitne tumhe pehle se pata the? Comment mein zaroor batana!",
+   "cameraDirectives": [
+    {
+     "id": "07-cam",
+     "startFrame": 1500,
+     "endFrame": 1621,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "textures": {
+  "entity/projectiles/arrow": {
+   "file": "entity__projectiles__arrow.png"
+  },
+  "entity/bell/bell_body": {
+   "file": "entity__bell__bell_body.png"
+  },
+  "block/dark_oak_planks": {
+   "file": "block__dark_oak_planks.png"
+  },
+  "block/stone": {
+   "file": "block__stone.png"
+  },
+  "entity/banner/banner_base": {
+   "file": "entity__banner__banner_base.png"
+  },
+  "entity/banner/base": {
+   "file": "entity__banner__base.png"
+  },
+  "entity/banner/rhombus": {
+   "file": "entity__banner__rhombus.png"
+  },
+  "entity/banner/stripe_bottom": {
+   "file": "entity__banner__stripe_bottom.png"
+  },
+  "entity/banner/stripe_center": {
+   "file": "entity__banner__stripe_center.png"
+  },
+  "entity/banner/border": {
+   "file": "entity__banner__border.png"
+  },
+  "entity/banner/stripe_middle": {
+   "file": "entity__banner__stripe_middle.png"
+  },
+  "entity/banner/half_horizontal": {
+   "file": "entity__banner__half_horizontal.png"
+  },
+  "entity/banner/circle": {
+   "file": "entity__banner__circle.png"
+  }
+ }
+}

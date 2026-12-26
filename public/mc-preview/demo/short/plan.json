@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0.0",
+ "kind": "AnimationPlan",
+ "script": {
+  "file": "",
+  "sha256": ""
+ },
+ "fps": 30,
+ "generatedBy": {
+  "backend": "skill",
+  "model": "demo"
+ },
+ "shots": [
+  {
+   "shotId": "A",
+   "take": null,
+   "startSec": 0.0,
+   "endSec": 3.5,
+   "startFrame": 0,
+   "endFrame": 105,
+   "environmentId": "demo-yard",
+   "charactersPresent": [],
+   "narrationText": "",
+   "cameraDirectives": [
+    {
+     "id": "cA",
+     "startFrame": 0,
+     "endFrame": 105,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "B",
+   "take": null,
+   "startSec": 3.5,
+   "endSec": 7.0,
+   "startFrame": 105,
+   "endFrame": 210,
+   "environmentId": "demo-yard",
+   "charactersPresent": [],
+   "narrationText": "",
+   "cameraDirectives": [
+    {
+     "id": "cB",
+     "startFrame": 105,
+     "endFrame": 210,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  }
+ ]
+}

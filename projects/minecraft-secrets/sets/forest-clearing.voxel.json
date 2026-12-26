@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "VoxelSet",
+  "id": "forest-clearing",
+  "theme": "forest",
+  "mcVersion": "any",
+  "palette": {
+    "d": "dirt",
+    "g": "grass_block",
+    "l": "oak_log",
+    "lv": "oak_leaves"
+  },
+  "ops": [
+    {
+      "op": "fill",
+      "from": [
+        -40,
+        -3,
+        -40
+      ],
+      "to": [
+        40,
+        -2,
+        40
+      ],
+      "block": "d"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -40,
+        -1,
+        -40
+      ],
+      "to": [
+        40,
+        -1,
+        40
+      ],
+      "block": "g"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -8,
+        0,
+        5
+      ],
+      "to": [
+        -8,
+        7,
+        5
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -11,
+        5,
+        2
+      ],
+      "to": [
+        -5,
+        8,
+        8
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        8,
+        0,
+        5
+      ],
+      "to": [
+        8,
+        7,
+        5
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        5,
+        5,
+        2
+      ],
+      "to": [
+        11,
+        8,
+        8
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -9,
+        0,
+        15
+      ],
+      "to": [
+        -9,
+        8,
+        15
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        -12,
+        6,
+        12
+      ],
+      "to": [
+        -6,
+        9,
+        18
+      ],
+      "block": "lv"
+    },
+    {
+      "op": "fill",
+      "from": [
+        9,
+        0,
+        15
+      ],
+      "to": [
+        9,
+        8,
+        15
+      ],
+      "block": "l"
+    },
+    {
+      "op": "fill",
+      "from": [
+        6,
+        6,
+        12
+      ],
+      "to": [
+        12,
+        9,
+        18
+      ],
+      "block": "lv"
+    }
+  ],
+  "sky": {
+    "preset": "day",
+    "fogNear": 35,
+    "fogFar": 90
+  },
+  "mobs": [],
+  "props": [
+    {
+      "id": "skeleton-bow",
+      "item": "bow",
+      "at": null,
+      "heldBy": "skeleton",
+      "facing": 0
+    }
+  ],
+  "characters": [],
+  "cameras": [
+    {
+      "id": "intro-wide",
+      "position": [
+        0,
+        5,
+        -22
+      ],
+      "lookAt": [
+        0,
+        2,
+        -4
+      ],
+      "fov": 50
+    }
+  ]
+}

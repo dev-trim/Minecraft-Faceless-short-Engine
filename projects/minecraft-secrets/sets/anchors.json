@@ -1,0 +1,125 @@
+{
+  "defaultSet": "plains",
+  "shotSets": {
+    "01": "plains",
+    "02": "forest-clearing",
+    "03": "dark-forest",
+    "04": "cat-territory",
+    "05": "honey-tower",
+    "06": "nether",
+    "07": "plains"
+  },
+  "cameras": {
+    "intro-wide": {
+      "pos": [
+        0,
+        5,
+        -22
+      ],
+      "look": [
+        0,
+        2,
+        -4
+      ],
+      "fov": 50
+    },
+    "intro-medium": {
+      "pos": [
+        0,
+        4,
+        -15
+      ],
+      "look": [
+        0,
+        1.5,
+        -6
+      ],
+      "fov": 45
+    },
+    "forest-medium": {
+      "pos": [
+        0,
+        4,
+        -14
+      ],
+      "look": [
+        0,
+        1.5,
+        -5
+      ],
+      "fov": 48
+    },
+    "enderman-reveal": {
+      "pos": [
+        0,
+        3.5,
+        -13
+      ],
+      "look": [
+        1.2,
+        1.7,
+        -1
+      ],
+      "fov": 42
+    },
+    "cat-clearing": {
+      "pos": [
+        0,
+        3,
+        -9
+      ],
+      "look": [
+        0,
+        1,
+        1
+      ],
+      "fov": 48
+    },
+    "honey-slide": {
+      "pos": [
+        12,
+        7,
+        -9
+      ],
+      "look": [
+        1.5,
+        6,
+        2
+      ],
+      "fov": 48
+    },
+    "nether-bed-wide": {
+      "pos": [
+        0,
+        5,
+        -18
+      ],
+      "look": [
+        0,
+        1,
+        1
+      ],
+      "fov": 48
+    },
+    "outro-medium": {
+      "pos": [
+        0,
+        4,
+        -15
+      ],
+      "look": [
+        0,
+        1.5,
+        -6
+      ],
+      "fov": 45
+    }
+  },
+  "spots": {
+    "hero-intro": [
+      0.5,
+      0,
+      -6.5
+    ]
+  }
+}
