@@ -47,5 +47,9 @@ export const Root: React.FC = () => (
       defaultProps={{ ...McShortDefaults, base: "mc-preview/minecraft-secrets/short", tail: 0, outFps: 60 }}
       calculateMetadata={mcShortMetadata}
     />
+    <Composition id="SkyblockTest" component={McShort} durationInFrames={450} fps={30}
+      width={1080} height={1920}
+      defaultProps={{ ...McShortDefaults, base: "mc-preview/skyblock-test/short", tail: 0 }}
+      calculateMetadata={mcShortMetadata} />
   </>
 );

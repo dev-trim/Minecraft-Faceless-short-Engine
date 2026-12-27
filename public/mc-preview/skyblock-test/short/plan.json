@@ -1,0 +1,115 @@
+{
+ "schemaVersion": "1.0.0",
+ "kind": "AnimationPlan",
+ "script": {
+  "file": "",
+  "sha256": ""
+ },
+ "fps": 30,
+ "generatedBy": {
+  "backend": "skill",
+  "model": "manual"
+ },
+ "shots": [
+  {
+   "shotId": "A",
+   "take": null,
+   "startSec": 0.0,
+   "endSec": 5.5,
+   "startFrame": 0,
+   "endFrame": 165,
+   "environmentId": "skyblock",
+   "charactersPresent": [],
+   "narrationText": "",
+   "cameraDirectives": [
+    {
+     "id": "cA",
+     "startFrame": 0,
+     "endFrame": 165,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "B",
+   "take": null,
+   "startSec": 5.5,
+   "endSec": 9.0,
+   "startFrame": 165,
+   "endFrame": 270,
+   "environmentId": "skyblock",
+   "charactersPresent": [],
+   "narrationText": "",
+   "cameraDirectives": [
+    {
+     "id": "cB",
+     "startFrame": 165,
+     "endFrame": 270,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "C",
+   "take": null,
+   "startSec": 9.0,
+   "endSec": 12.8,
+   "startFrame": 270,
+   "endFrame": 384,
+   "environmentId": "skyblock",
+   "charactersPresent": [],
+   "narrationText": "",
+   "cameraDirectives": [
+    {
+     "id": "cC",
+     "startFrame": 270,
+     "endFrame": 384,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  },
+  {
+   "shotId": "D",
+   "take": null,
+   "startSec": 12.8,
+   "endSec": 15.0,
+   "startFrame": 384,
+   "endFrame": 450,
+   "environmentId": "skyblock",
+   "charactersPresent": [],
+   "narrationText": "",
+   "cameraDirectives": [
+    {
+     "id": "cD",
+     "startFrame": 384,
+     "endFrame": 450,
+     "action": "camera.hold",
+     "anchor": null,
+     "params": {},
+     "sourceRefs": []
+    }
+   ],
+   "animationEvents": [],
+   "continuityState": [],
+   "skipped": []
+  }
+ ]
+}
