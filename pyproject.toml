@@ -1,0 +1,23 @@
+[project]
+name = "minecraft-faceless-short-engine"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "KaisoX24", email = "acharjyapramit@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "scipy>=1.18.1",
+    "unidecode>=1.4.0",
+]
+
+[project.scripts]
+minecraft-faceless-short-engine = "minecraft_faceless_short_engine:main"
+
+[build-system]
+requires = ["uv_build>=0.12.16,<0.13.0"]
+build-backend = "uv_build"
