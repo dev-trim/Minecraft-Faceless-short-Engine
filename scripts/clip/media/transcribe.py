@@ -13,7 +13,7 @@ from faster_whisper import WhisperModel
 def transcribe(audio: str) -> list[dict]:
     "Audio transcription using whisper large"
     MODEL_DIR = Path(__file__).resolve().parents[3] / "models" / "whisper-large-v3-ct2"
-    model = WhisperModel(MODEL_DIR, device="cuda", compute_type="float16")
+    model = WhisperModel(str(MODEL_DIR), device="cuda", compute_type="float16")
     segments, _ = model.transcribe(
         audio, word_timestamps=True, condition_on_previous_text=False
     )
